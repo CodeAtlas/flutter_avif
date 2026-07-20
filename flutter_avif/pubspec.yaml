@@ -10,13 +10,41 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_avif_platform_interface: ^3.1.0
-  flutter_avif_android: ^3.1.0
-  flutter_avif_ios: ^3.1.0
-  flutter_avif_macos: ^3.1.0
-  flutter_avif_linux: ^3.1.0
-  flutter_avif_windows: ^3.1.0
-  flutter_avif_web: ^3.1.0
+  flutter_avif_platform_interface:
+    git:
+      url: git@github.com:CodeAtlas/flutter_avif.git
+      path: flutter_avif_platform_interface
+      ref: main
+  flutter_avif_android:
+    git:
+      url: git@github.com:CodeAtlas/flutter_avif.git
+      path: flutter_avif_android
+      ref: main
+  flutter_avif_ios:
+    git:
+      url: git@github.com:CodeAtlas/flutter_avif.git
+      path: flutter_avif_ios
+      ref: main
+  flutter_avif_macos:
+    git:
+      url: git@github.com:CodeAtlas/flutter_avif.git
+      path: flutter_avif_macos
+      ref: main
+  flutter_avif_linux:
+    git:
+      url: git@github.com:CodeAtlas/flutter_avif.git
+      path: flutter_avif_linux
+      ref: main
+  flutter_avif_windows:
+    git:
+      url: git@github.com:CodeAtlas/flutter_avif.git
+      path: flutter_avif_windows
+      ref: main
+  flutter_avif_web:
+    git:
+      url: git@github.com:CodeAtlas/flutter_avif.git
+      path: flutter_avif_web
+      ref: main
   http: ^1.2.2
   exif: ^3.3.0
   flutter_cache_manager: ^3.4.1

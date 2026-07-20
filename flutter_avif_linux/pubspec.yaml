@@ -10,7 +10,11 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_avif_platform_interface: ^3.1.0
+  flutter_avif_platform_interface:
+    git:
+      url: git@github.com:CodeAtlas/flutter_avif.git
+      path: flutter_avif_platform_interface
+      ref: main
 
 dev_dependencies:
   flutter_test:
